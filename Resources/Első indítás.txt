@@ -1,0 +1,21 @@
+LAUNCHPAD – TELEPÍTÉS
+
+1. Húzd a Launchpad ikonját a mellette lévő Applications (Alkalmazások) mappába.
+2. Nyisd meg az Alkalmazások mappából. A macOS első alkalommal letiltja, mert az app
+   nincs az Apple-nél hitelesítve. Zárd be az üzenetet.
+3. Nyisd meg: Rendszerbeállítások › Adatvédelem és biztonság. Görgess le a Biztonság részhez,
+   és a Launchpad mellett kattints a „Megnyitás mindenképp” gombra.
+
+Ezt csak egyszer kell megtenni. Megnyitás később: ⌃⌥⌘L, vagy az app ikonja.
+
+----------------------------------------------------------------------
+
+LAUNCHPAD – INSTALLATION
+
+1. Drag Launchpad onto the Applications folder.
+2. Open it from Applications. macOS blocks it the first time because the app is not
+   notarized by Apple. Close the message.
+3. Go to System Settings › Privacy & Security, scroll down to Security,
+   and choose Open Anyway next to Launchpad.
+
+You only need to do this once.

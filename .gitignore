@@ -1,0 +1,31 @@
+# Fordítás eredménye (a kész app a Releases oldalon van)
+.build/
+build/
+dist/
+DerivedData/
+*.dmg
+*.zip
+*.app/
+*.dSYM/
+
+# Eszközök saját fájljai
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+.vscode/
+.idea/
+.claude/
+
+# macOS
+.DS_Store
+._*
+
+# Napló, titkok, helyi beállítások
+*.log
+naplo.txt
+.env
+.env.*
+*.p12
+*.cer
+*.mobileprovision

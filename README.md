@@ -76,4 +76,6 @@ Open it with <kbd>⌃</kbd><kbd>⌥</kbd><kbd>⌘</kbd><kbd>L</kbd> or by clicki
 
 ---
 
+Licenc: [MIT](LICENSE), az 1.2-es kiadásra is érvényes. · License: [MIT](LICENSE), also covers release 1.2.
+
 Független projekt, nem az Apple terméke. A Launchpad, a macOS és a Mac az Apple Inc. védjegyei. · Independent project, not affiliated with Apple Inc.
